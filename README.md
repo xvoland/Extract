@@ -189,11 +189,11 @@ Extract community? Help us keep it alive by donating funds to cover project expe
 
 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [How to Open a Bottle Without Getting Your Hands Dirty!](https://www.youtube.com/watch?v=1BELPYep0UQ)
 - [Озвучка Duke Nukem 3D в 1986 — это вам не GTA VI в 2026](https://www.youtube.com/watch?v=NDETFFL_I4c)
 - [I Found a Better Way to Repair Old TV Remote Controls!](https://www.youtube.com/watch?v=24En6Iv5xr0)
 - [Nano Banana 2.1 Just Changed AI Image Editing in Photoshop](https://www.youtube.com/watch?v=9MeMCx05shM)
 - [🔴 Live: Fish Control 🐟 Endless Ocean, Driven by Chat &lpar;Test&rpar; | Screensaver](https://www.youtube.com/watch?v=K7nDut5oizE)
-- [🔴 Live: Fish Control 🐟 Endless Ocean, Driven by Chat &lpar;Test&rpar; | Screensaver](https://www.youtube.com/watch?v=dlz8QHNDMq0)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...][youtube]
